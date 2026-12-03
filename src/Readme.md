@@ -1,0 +1,1 @@
+https://konczbalazs.netlify.app/
