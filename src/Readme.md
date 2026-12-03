@@ -1,1 +1,1 @@
-https://konczbalazs.netlify.app/
+https://healthcalc-kb.netlify.app/
